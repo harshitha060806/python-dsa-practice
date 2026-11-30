@@ -44,3 +44,25 @@ for i in range(n):
 
 # Time Complexity: O(2^n) for the naive recursive approach
 # Space Complexity: O(n)
+
+
+
+# Problem 24: Sum of First N Natural Numbers
+
+def sum_n(n):
+    if n == 0:
+        return 0
+
+    return n + sum_n(n - 1)
+
+
+# Example
+n = 5
+
+result = sum_n(n)
+
+print("Sum:", result)
+
+
+# Time Complexity: O(n)
+# Space Complexity: O(n)
