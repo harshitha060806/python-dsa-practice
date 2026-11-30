@@ -147,6 +147,43 @@ print("Linked List:")
 ll.display()
 
 
+# Problem 12: Reverse a Singly Linked List
+
+def reverse_list(self):
+    previous = None
+    current = self.head
+
+    while current:
+        next_node = current.next
+        current.next = previous
+        previous = current
+        current = next_node
+
+    self.head = previous
+
+
+# Example
+ll = LinkedList()
+
+ll.insert_end(10)
+ll.insert_end(20)
+ll.insert_end(30)
+ll.insert_end(40)
+
+print("Original Linked List:")
+ll.display()
+
+ll.reverse_list()
+
+print("Reversed Linked List:")
+ll.display()
+
+
+# Time Complexity: O(n)
+# Space Complexity: O(1)
+
+
+
 # Beginning Insertion: O(1)
 # End Insertion: O(n)
 # Space Complexity: O(1) auxiliary per insertion
