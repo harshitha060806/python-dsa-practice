@@ -103,3 +103,33 @@ print("Array after removing duplicates:", result)
 
 
 
+# Problem 8: Two Sum
+
+def two_sum(arr, target):
+    seen = {}
+
+    for i in range(len(arr)):
+        required = target - arr[i]
+
+        if required in seen:
+            return [seen[required], i]
+
+        seen[arr[i]] = i
+
+    return [-1, -1]
+
+
+# Example
+arr = [2, 7, 11, 15]
+target = 9
+
+result = two_sum(arr, target)
+print("Indices:", result)
+
+
+# Time Complexity: O(n) average
+# Space Complexity: O(n)
+
+
+
+
