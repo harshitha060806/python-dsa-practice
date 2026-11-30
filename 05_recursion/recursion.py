@@ -66,3 +66,25 @@ print("Sum:", result)
 
 # Time Complexity: O(n)
 # Space Complexity: O(n)
+
+
+
+# Problem 25: Reverse a String Using Recursion
+
+def reverse_string(s):
+    if len(s) <= 1:
+        return s
+
+    return reverse_string(s[1:]) + s[0]
+
+
+# Example
+text = "python"
+
+result = reverse_string(text)
+
+print("Reversed string:", result)
+
+
+# Time Complexity: O(n^2) due to string slicing and concatenation
+# Space Complexity: O(n)
