@@ -102,6 +102,47 @@ ll.insert_end(30)
 ll.insert_beginning(10)
 ll.insert_end(40)
 
+# Problem 11: Delete a Node from a Linked List
+
+def delete_node(self, key):
+    current = self.head
+
+    if current is None:
+        return
+
+    if current.data == key:
+        self.head = current.next
+        return
+
+    while current.next:
+        if current.next.data == key:
+            current.next = current.next.next
+            return
+
+        current = current.next
+
+
+# Example
+ll = LinkedList()
+
+ll.insert_end(10)
+ll.insert_end(20)
+ll.insert_end(30)
+ll.insert_end(40)
+
+print("Before deletion:")
+ll.display()
+
+ll.delete_node(30)
+
+print("After deletion:")
+ll.display()
+
+
+# Time Complexity: O(n)
+# Space Complexity: O(1)
+
+
 print("Linked List:")
 ll.display()
 
