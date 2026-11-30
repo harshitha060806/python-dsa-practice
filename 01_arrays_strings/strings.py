@@ -56,3 +56,31 @@ print("Consonants:", c)
 
 # Time Complexity: O(n)
 # Space Complexity: O(1)
+
+
+# Problem 7: Character Frequency in a String
+
+def character_frequency(s):
+    frequency = {}
+
+    for ch in s:
+        if ch != " ":
+            if ch in frequency:
+                frequency[ch] += 1
+            else:
+                frequency[ch] = 1
+
+    return frequency
+
+
+# Example
+text = "programming"
+
+result = character_frequency(text)
+
+print("Character frequency:", result)
+
+
+# Time Complexity: O(n) average
+# Space Complexity: O(k)
+
