@@ -77,3 +77,29 @@ print("Reversed array:", result)
 # Space Complexity: O(1)
 
 
+# Problem 4: Remove Duplicates from an Array
+
+def remove_duplicates(arr):
+    result = []
+    seen = set()
+
+    for num in arr:
+        if num not in seen:
+            result.append(num)
+            seen.add(num)
+
+    return result
+
+
+# Example
+arr = [1, 2, 2, 3, 4, 4, 5]
+
+result = remove_duplicates(arr)
+print("Array after removing duplicates:", result)
+
+
+# Time Complexity: O(n) average
+# Space Complexity: O(n)
+
+
+
