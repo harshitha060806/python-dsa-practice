@@ -37,3 +37,37 @@ display(root)
 
 # Time Complexity: O(n)
 # Space Complexity: O(h) for recursive traversal
+
+
+
+
+
+# Problem 27: Inorder Traversal
+
+def inorder(root):
+    if root is None:
+        return
+
+    inorder(root.left)
+    print(root.data, end=" ")
+    inorder(root.right)
+
+
+# Example
+root = Node(10)
+
+root.left = Node(20)
+root.right = Node(30)
+
+root.left.left = Node(40)
+root.left.right = Node(50)
+
+root.right.left = Node(60)
+root.right.right = Node(70)
+
+print("Inorder Traversal:")
+inorder(root)
+
+
+# Time Complexity: O(n)
+# Space Complexity: O(h)
